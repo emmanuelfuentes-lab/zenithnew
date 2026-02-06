@@ -1,0 +1,1007 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800;900&family=JetBrains+Mono:wght@400;700&display=swap" rel="stylesheet">
+  
+  <script>
+    /** * ZENITH APEX OS: AUTHORITATIVE CONFIGURATION 
+     * CALIBRATION: ARASAKA INDUSTRIAL DENSITY 
+     * LOGIC GATE: PERSISTENT INTEGRATION
+     * VERSION: 2.4.5 - HARDWARE LOCK + INTENSE SYNC
+     * ENCODING: UTF-8 ARASAKA STANDARD
+     * [SECURITY CLEARANCE: LEVEL 4]
+     * [HARDWARE STATUS: DPI CALIBRATED]
+     */
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cyber: { 
+              bg: '#050505', 
+              card: '#0c0c0c', 
+              accent: '#ff3131', /* Restored Obsidian Hazard Red */
+              green: '#00f2ff', 
+              border: 'rgba(255,49,49,0.45)', 
+              dim: 'rgba(255,255,255,0.12)' 
+            }
+          },
+          fontFamily: { 
+            sans: ['Inter', 'sans-serif'], 
+            mono: ['JetBrains Mono', 'monospace'] 
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    /** * INDUSTRIAL PHYSICS ENGINE: MASTER LAYER 
+     * TARGET: ZERO-CLIP HARDWARE VISIBILITY
+     * CALIBRATION: DPI-AWARE ROOT SCALE
+     */
+    :root { 
+      --accent: #ff3131; 
+      --green: #00f2ff; 
+      --yellow: #ffea00; 
+      --sidebar-w: 360px; 
+      --arasaka-wave: cubic-bezier(0.19, 1, 0.22, 1);
+      --forge-glow: 0 0 60px rgba(0, 242, 255, 0.8);
+      --transition-speed: 0.45s;
+    }
+
+    /* FORCED HARDWARE CALIBRATION LOCK */
+    html, body { 
+      margin: 0; 
+      padding: 0; 
+      width: 100vw !important; 
+      height: 100vh !important; 
+      overflow: hidden !important; 
+      position: fixed; /* DPI-AWARE HARDWARE LOCK */
+      background-color: #050505; 
+      color: white; 
+      font-family: 'Inter', sans-serif; 
+      transition: all var(--transition-speed) var(--arasaka-wave); 
+      -webkit-font-smoothing: antialiased;
+      image-rendering: optimizeSpeed;
+    }
+
+    /**
+     * TELEMETRY COMMIT ANIMATION ENGINE
+     * TRIGGERED ON NEXUS HANDSHAKE
+     */
+    @keyframes commitPulse {
+      0% { 
+        background-color: var(--accent); 
+        box-shadow: 0 0 5px var(--accent); 
+      }
+      50% { 
+        background-color: #ffffff; 
+        box-shadow: 0 0 40px #ffffff; 
+        color: #000; 
+      }
+      100% { 
+        background-color: var(--accent); 
+        box-shadow: 0 0 5px var(--accent); 
+      }
+    }
+
+    .committing-state { 
+      animation: commitPulse 0.5s infinite ease-in-out !important; 
+      pointer-events: none; 
+    }
+
+    /**
+     * TELEMETRY BACKGROUND SCROLL ENGINE
+     * GEOMETRIC PARALLAX LAYER
+     */
+    .cyber-bg::before { 
+      content: ""; 
+      position: fixed; 
+      inset: 0; 
+      pointer-events: none; 
+      z-index: 0; 
+      opacity: 0.12; 
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 100 100'%3E%3Cpath d='M0 100 L50 0 L100 100 Z M50 0 L50 100 M0 50 L100 50' stroke='white' stroke-width='0.3' fill='none'/%3E%3C/svg%3E"); 
+      animation: fScroll 55s infinite linear; 
+      will-change: background-position;
+    }
+
+    @keyframes fScroll { 
+      from { background-position: 0 0; } 
+      to { background-position: 1000px 1000px; } 
+    }
+    
+    /**
+     * HARDWARE RECALIBRATION: TABLET OVERRIDES
+     * DYNAMIC VIEWPORT SCALING
+     */
+    body.tablet-mode { 
+      --sidebar-w: 260px; 
+    }
+    body.tablet-mode .table-width-lock { 
+      min-width: 1050px !important; 
+    }
+    body.tablet-mode h1#tqc { 
+      font-size: 50px !important; 
+      color: var(--green) !important; 
+      filter: drop-shadow(0 0 25px rgba(0, 242, 255, 0.8)); 
+    }
+    body.tablet-mode .bg-cyber-card { 
+      border-color: var(--green) !important; 
+    }
+
+    /**
+     * IDENTITY BADGE MODULE
+     * NEON CYAN PROFILE ENGINE
+     */
+    .badge-circle {
+      width: 44px; 
+      height: 44px; 
+      border-radius: 50%; 
+      border: 2px solid var(--green);
+      display: flex; 
+      align-items: center; 
+      justify-content: center;
+      font-family: 'JetBrains Mono', monospace; 
+      font-weight: 900; 
+      color: var(--green);
+      background: rgba(0, 242, 255, 0.1); 
+      box-shadow: 0 0 15px rgba(0, 242, 255, 0.4);
+      flex-shrink: 0; 
+      text-shadow: 0 0 8px var(--green);
+    }
+
+    .name-plate { 
+      font-family: 'Inter', sans-serif; 
+      font-weight: 800; 
+      letter-spacing: 0.12em; 
+      text-transform: uppercase; 
+      color: white; 
+      font-size: 13px; 
+    }
+
+    /**
+     * ARASAKA WAVE UI: LIQUID SHARD ANIMATION
+     * BLUR-TO-SHARP FOCUS TRANSITION
+     */
+    @keyframes shardWaveEntrance {
+      0% { 
+        opacity: 0; 
+        transform: translateX(-40px) scaleX(1.15); 
+        filter: blur(12px); 
+      }
+      100% { 
+        opacity: 1; 
+        transform: translateX(0) scaleX(1); 
+        filter: blur(0); 
+      }
+    }
+
+    .shard-item { 
+      animation: shardWaveEntrance 0.75s var(--arasaka-wave) forwards; 
+      animation-delay: calc(var(--idx) * 0.035s);
+      opacity: 0; 
+      margin-bottom: 8px; 
+    }
+
+    .shard-wrapper { 
+      display: grid; 
+      grid-template-rows: 0fr; 
+      transition: grid-template-rows 0.55s var(--arasaka-wave); 
+    }
+
+    .shard-wrapper.open { 
+      grid-template-rows: 1fr; 
+    }
+
+    .shard-content { 
+      overflow: hidden; 
+      border-left: 2px solid rgba(0, 242, 255, 0.1); 
+      margin-left: 2px; 
+    }
+
+    /**
+     * NEXUS ICON PULSE HEARTBEAT
+     * REAL-TIME CONNECTION VISUALIZER
+     */
+    @keyframes nexusPulse { 
+      0%, 100% { 
+        filter: drop-shadow(0 0 2px var(--green)); 
+        opacity: 0.5; 
+      } 
+      50% { 
+        filter: drop-shadow(0 0 10px var(--green)); 
+        opacity: 1; 
+      } 
+    }
+    .nexus-pulse { 
+      animation: nexusPulse 2s infinite ease-in-out; 
+    }
+
+    /**
+     * NOTE FORGE SESSION: CALIBRATED 750PX TERMINAL
+     * PREVENTS DATA CLIPPING ON TELEMETRY ENTRY
+     */
+    .forge-container {
+      background: #0c0c0c !important; 
+      border: 2px solid var(--green) !important;
+      box-shadow: var(--forge-glow); 
+      padding: 40px; 
+      width: 750px; /* AUTHORITATIVE WIDTH LOCK */
+      position: relative;
+    }
+
+    .forge-active-glow { 
+      animation: forgePulse 2.5s infinite ease-in-out; 
+    }
+
+    @keyframes forgePulse { 
+      0%, 100% { 
+        box-shadow: 0 0 20px rgba(0, 242, 255, 0.3); 
+        border-color: rgba(0, 242, 255, 0.5); 
+      } 
+      50% { 
+        box-shadow: 0 0 80px rgba(0, 242, 255, 0.9); 
+        border-color: rgba(0, 242, 255, 1); 
+      } 
+    }
+
+    .forge-input { 
+      width: 100%; 
+      background: #000000 !important; 
+      border: 1px solid rgba(0, 242, 255, 0.4); 
+      color: var(--green); 
+      padding: 15px; 
+      border-radius: 2px; 
+      font-family: 'JetBrains Mono', monospace; 
+      outline: none; 
+      font-weight: 700; 
+      font-size: 14px; 
+      transition: all 0.3s;
+    }
+
+    /**
+     * RESTORED: HUB FOLDER GEOMETRY
+     * ARASAKA INDUSTRIAL CLIP-PATH
+     */
+    .hub-folder-box { 
+      width: 175px; 
+      height: 175px; 
+      background: #0c0c0c; 
+      display: flex; 
+      flex-direction: column; 
+      align-items: center; 
+      justify-content: center; 
+      gap: 8px; 
+      cursor: pointer; 
+      transition: all 0.4s var(--arasaka-wave);
+      clip-path: polygon(0 15%, 15% 0, 100% 0, 100% 85%, 85% 100%, 0 100%);
+      border: 1px solid rgba(255,255,255,0.06);
+    }
+    .hub-folder-box:hover { 
+      border-color: var(--green); 
+      transform: translateY(-5px); 
+      box-shadow: 0 15px 35px rgba(0,0,0,0.8); 
+    }
+
+    /**
+     * GRIDLOCK PROTOCOL: DEFINITIONS
+     * PERCENTAGE AUTHORITATIVE COLUMNS
+     */
+    .strict-grid-pipeline, .strict-grid-history { 
+      display: grid; 
+      grid-template-columns: 24% 12% 12% 12% 22% 12% 6% !important; 
+      align-items: center; 
+      width: 100%; 
+    }
+
+    .strict-grid-registry { 
+      display: grid; 
+      grid-template-columns: 14% 14% 14% 14% 14% 14% 10% 6% !important; 
+      align-items: center; 
+      width: 100%; 
+    }
+
+    /* SCROLL ENGINE PHYSICS */
+    .custom-scrollbar::-webkit-scrollbar { 
+      width: 5px; 
+      height: 5px; 
+    }
+
+    .custom-scrollbar::-webkit-scrollbar-thumb { 
+      background: var(--accent); 
+    }
+
+    .terminal-body { 
+      height: 100%; 
+      overflow-y: auto !important; 
+      padding: 24px; 
+      font-family: 'JetBrains Mono'; 
+      font-size: 11px; 
+      line-height: 1.6; 
+      background: rgba(0,0,0,0.3); 
+    }
+
+    /**
+     * INTENSE GLOW MODULES
+     * PIPELINE GREEN VS HISTORY YELLOW
+     */
+    .notes-underglow { 
+      color: var(--green) !important; 
+      filter: drop-shadow(0 0 10px rgba(0, 242, 255, 0.8)); 
+      font-weight: 800; 
+      cursor: pointer; 
+    }
+
+    .history-yellow-glow { 
+      color: var(--yellow) !important; 
+      filter: drop-shadow(0 0 15px rgba(255, 234, 0, 0.9)) !important; 
+      font-weight: 900 !important; 
+      cursor: pointer; 
+    }
+    
+    .industrial-shard-header { 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+      padding: 16px 20px; 
+      background: rgba(0, 242, 255, 0.04); 
+      border-left: 5px solid var(--green); 
+      color: var(--green); 
+      font-weight: 900; 
+      font-family: 'JetBrains Mono'; 
+      cursor: pointer; 
+      text-transform: uppercase; 
+    }
+
+    .view-btn.active-tab { 
+      background: var(--accent); 
+      color: #000; 
+      box-shadow: 0 0 25px var(--accent); 
+    }
+
+    .clip-cyber { 
+      clip-path: polygon(0 20%, 20% 0, 100% 0, 100% 80%, 80% 100%, 0 100%); 
+    }
+
+    .sticky-header { 
+      position: sticky; 
+      top: 0; 
+      background: #0b0b0b !important; 
+      z-index: 100; 
+      border-bottom: 2px solid rgba(255,49,49,0.3); 
+    }
+
+    /* --- RESTORED OBSIDIAN HAZARD: GLITCH & BLEED ENGINE --- */
+    #tqc {
+      font-family: 'JetBrains Mono', monospace;
+      color: #ff3131; 
+      text-shadow: 0 0 20px rgba(255, 49, 49, 0.9), 0 0 40px rgba(255, 49, 49, 0.5);
+      line-height: 0.8;
+      position: relative;
+      transition: all 0.3s var(--arasaka-wave);
+    }
+
+    @keyframes qcFlicker {
+      0% { opacity: 1; transform: skew(0deg); filter: contrast(1); }
+      5% { opacity: 0.7; transform: skew(2deg); filter: contrast(1.5); }
+      10% { opacity: 1; transform: skew(0deg); }
+      15% { opacity: 0.8; transform: scaleY(1.1); }
+      20% { opacity: 1; transform: scaleY(1); }
+      100% { opacity: 1; }
+    }
+
+    .glitch-active {
+      animation: qcFlicker 4s infinite step-end;
+    }
+
+    .qc-container {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      justify-content: center;
+      margin-top: 15px;
+    }
+
+    .qc-label-restored {
+      color: #ff3131;
+      font-size: 11px;
+      font-weight: 900;
+      letter-spacing: 0.3em;
+      margin-top: 10px;
+      text-transform: uppercase;
+      font-family: 'JetBrains Mono', monospace;
+      text-shadow: 0 0 8px rgba(255, 49, 49, 0.6);
+      opacity: 0.8;
+    }
+  </style>
+</head>
+
+<body class="cyber-bg" onload="refresh(); startPulse();">
+
+  <div class="flex h-screen w-full relative z-10 selection:bg-cyber-accent selection:text-black overflow-hidden">
+    
+    <aside class="w-[90px] bg-black/95 border-r border-cyber-accent flex flex-col items-center py-12 gap-10 z-40 h-full backdrop-blur-md">
+        
+       <button onclick="switchView('pipeline', this)" class="view-btn w-[65px] py-4 border clip-cyber transition-all bg-cyber-accent text-black active-tab">📊</button>
+       
+       <button onclick="switchView('registry', this)" class="view-btn w-[65px] py-4 border clip-cyber transition-all bg-cyber-card border-cyber-border text-cyber-accent uppercase font-black text-[9px]">Reg</button>
+       
+       <button onclick="switchView('history', this)" class="view-btn w-[65px] py-4 border clip-cyber transition-all bg-cyber-card border-cyber-border text-cyber-accent font-black text-[9px]">HIS</button>
+       
+       <div class="mt-auto mb-10 flex flex-col gap-5 p-2 border border-cyber-border rounded-lg bg-black/50 shadow-inner">
+          <button id="m-desk" onclick="setMode('desktop')" class="w-12 h-12 border clip-cyber bg-cyber-accent text-black font-black text-[10px] uppercase shadow-[0_0_12px_#ff3131] hover:scale-105">D</button>
+          <button id="m-tab" onclick="setMode('tablet')" class="w-12 h-12 border clip-cyber border-cyber-border text-cyber-green font-black text-[10px] uppercase transition-all hover:scale-105">T</button>
+       </div>
+       
+    </aside>
+
+    <main class="flex-1 flex flex-col p-6 overflow-hidden gap-6">
+      
+      <div class="flex gap-4">
+        <div class="flex-1 relative group">
+          <input type="text" id="gSearch" oninput="renderTable()" placeholder="ACCESS CORE CORE TELEMETRY..." class="w-full bg-[#0d0d0dcc] border border-cyber-border p-4 pl-12 text-white rounded-sm text-[14px] outline-none focus:border-cyber-green transition-all shadow-xl font-mono tracking-wider">
+          <span class="absolute left-4 top-4.5 opacity-40 group-hover:opacity-100 transition-opacity">🔍</span>
+        </div>
+        <button onclick="openForge()" class="bg-[#111] text-cyber-accent border border-cyber-border px-10 py-2 text-[11px] font-black hover:bg-cyber-accent hover:text-black transition-all clip-cyber uppercase tracking-[0.1em] shadow-lg">+ FORGE</button>
+      </div>
+
+      <div class="flex-1 bg-black/60 backdrop-blur-2xl border border-cyber-border rounded-lg overflow-hidden flex flex-col shadow-2xl">
+        <div class="flex-1 overflow-auto custom-scrollbar">
+            <div class="table-width-lock"> 
+                <table class="w-full border-collapse text-[11px]">
+                  <thead id="tHead" class="sticky-header"></thead>
+                  <tbody id="tBody" class="divide-y divide-white/5"></tbody>
+                </table>
+            </div>
+        </div>
+      </div>
+      
+    </main>
+
+    <aside id="main-sidebar" class="bg-black/60 border-l border-cyber-border backdrop-blur-xl flex flex-col h-full overflow-hidden transition-all duration-500 shadow-2xl" style="width: var(--sidebar-w);">
+      
+      <div class="p-6 shrink-0">
+        <div class="bg-cyber-card border-[2.5px] border-cyber-accent p-6 text-right relative overflow-hidden transition-all duration-500 shadow-xl">
+          <div class="flex justify-between items-start mb-4">
+            <button onclick="refresh()" id="syncBtn" class="text-cyber-accent hover:text-white transition-all text-3xl">↻</button>
+            <div class="flex flex-col items-end">
+              <p id="lastSync" class="text-[10px] opacity-40 font-mono uppercase font-black tracking-widest">Sync: ACTIVE</p>
+              <p class="text-[10px] text-cyber-green font-black tracking-[0.2em] mt-2 uppercase font-mono animate-pulse">NEXUS_CONNECTED</p>
+            </div>
+          </div>
+          
+          <div class="qc-container">
+            <h1 id="tqc" class="glitch-active" style="font-size: 85px;">0</h1>
+            <div class="qc-label-restored">TOTAL READY FOR QC</div>
+          </div>
+        </div>
+      </div>
+
+      <div id="shards" class="flex flex-col shrink-0 flex-1 overflow-y-auto custom-scrollbar px-3 gap-1"></div>
+
+      <button onclick="toggleHub(true)" class="mx-6 my-4 bg-cyber-green text-black p-6 font-black text-center hover:bg-white transition-all flex items-center justify-center gap-4 clip-cyber-card shrink-0 uppercase tracking-[0.2em] font-mono text-xs shadow-xl">🖥️ PROJECT HUB</button>
+      
+      <div class="flex-1 flex flex-col bg-black/95 border border-cyber-border min-h-[300px] mx-6 mb-6 overflow-hidden rounded-sm shadow-inner relative">
+        <div class="p-4 text-cyber-green font-mono text-[10px] border-b border-white/10 sticky top-0 bg-black z-10 uppercase tracking-widest font-black">> LOGS_LIVE_FEED</div>
+        <div id="logList" class="terminal-body custom-scrollbar text-white/90 selection:bg-cyber-green"></div>
+      </div>
+      
+    </aside>
+
+  </div>
+
+  <div id="noteModal" class="fixed inset-0 bg-black/90 backdrop-blur-md z-[2000] flex items-center justify-center hidden">
+    <div id="noteEditorContainer" class="bg-[#0c0c0c] border-2 border-cyber-accent p-10 w-[600px] shadow-[0_0_50px_rgba(255,49,49,0.3)]">
+      
+      <h2 id="noteEditorTitle" class="text-cyber-accent font-black text-2xl mb-8 uppercase tracking-[0.3em] font-mono border-b border-cyber-accent pb-4">>> Note_Edit_Handshake</h2>
+      
+      <textarea id="noteTextarea" class="w-full h-80 bg-black border border-cyber-accent p-6 text-cyber-green font-mono outline-none focus:border-white mb-8 text-sm leading-relaxed"></textarea>
+      
+      <div class="grid grid-cols-2 gap-6">
+        <button id="saveNoteBtn" onclick="saveNote()" class="bg-cyber-accent text-black p-5 font-black uppercase tracking-widest hover:bg-white transition-all shadow-lg">COMMIT_SAVE</button>
+        <button onclick="closeNote()" class="border border-cyber-accent text-cyber-accent p-5 font-black uppercase hover:bg-cyber-accent hover:text-black transition-all">ABORT_X</button>
+      </div>
+      
+    </div>
+  </div>
+
+  <div id="forgeBox" class="fixed inset-0 bg-black/95 backdrop-blur-md z-[1000] flex items-center justify-center p-6 hidden">
+    <div class="forge-container forge-active-glow">
+      
+      <div class="absolute top-0 left-0 w-full h-1 bg-cyber-green animate-pulse"></div>
+      
+      <h2 id="fTitle" class="text-cyber-green text-4xl font-black mb-10 uppercase tracking-[0.4em] text-center font-mono">Note_Forge_Session</h2>
+      
+      <div id="fFields" class="flex flex-col gap-6"></div>
+      
+      <button onclick="submitForge()" class="w-full mt-10 bg-cyber-green text-black p-6 font-black hover:bg-white transition-all uppercase font-mono shadow-[0_0_30px_rgba(0,242,255,0.6)]">COMMIT_TRANSACTION</button>
+      
+      <button onclick="openForge(false)" class="w-full text-center text-cyber-accent text-[12px] mt-8 hover:text-white cursor-pointer font-black uppercase tracking-[0.4em] opacity-60">ABORT_INIT</button>
+      
+    </div>
+  </div>
+
+  <div id="hubModal" class="fixed inset-0 bg-black z-[150] overflow-hidden hidden">
+    <div id="hubWrapper" class="flex w-[300%] h-full transition-transform duration-700 ease-[var(--arasaka-wave)]">
+      
+      <div class="w-1/3 h-full p-20 flex flex-col border-r border-white/5">
+        <h1 class="text-5xl font-black text-white mb-12 uppercase font-mono tracking-tighter border-b-2 border-cyber-accent pb-4 w-fit">Nexus_Directory</h1>
+        <div id="dirGrid" class="flex flex-wrap gap-8"></div>
+        <button onclick="toggleHub(false)" class="mt-auto text-cyber-accent hover:text-white uppercase tracking-[0.4em] text-sm text-left font-mono font-black pt-6">DISCONNECT</button>
+      </div>
+      
+      <div class="w-1/3 h-full p-20 flex flex-col bg-[#0a0a0a]">
+        <button onclick="shiftHub(0)" class="text-cyber-green mb-10 text-sm uppercase font-mono font-black tracking-widest hover:text-white transition-colors">← RETURN</button>
+        <div id="fileList" class="flex flex-col gap-4 overflow-y-auto pr-6 custom-scrollbar"></div>
+      </div>
+      
+      <div class="w-1/3 h-full p-20 flex flex-col bg-[#000000]">
+        <button onclick="shiftHub(1)" class="text-cyber-green mb-10 text-sm uppercase font-mono font-black tracking-widest hover:text-white transition-colors">← BACK</button>
+        <iframe id="docFrameHub" class="flex-1 border border-cyber-border bg-white rounded-lg"></iframe>
+      </div>
+      
+    </div>
+  </div>
+
+  <div id="pModal" class="fixed inset-0 bg-black/98 z-[200] p-12 hidden flex items-center justify-center">
+    <div class="w-full h-full bg-black border-4 border-cyber-accent flex flex-col relative shadow-2xl clip-modal">
+      
+      <div class="flex justify-between items-center p-8 bg-cyber-card border-b-2">
+        <span id="pTitle" class="text-cyber-green font-black tracking-[5px] text-2xl animate-pulse uppercase font-mono">Projection_Handshake</span>
+        <button onclick="closeProjection()" class="bg-cyber-accent text-black font-black px-12 py-4 hover:bg-white transition-all uppercase font-mono tracking-widest shadow-lg">CLOSE_X</button>
+      </div>
+      
+      <iframe id="pFrame" class="flex-1 bg-white border-none opacity-90 transition-all duration-700"></iframe>
+      
+    </div>
+  </div>
+
+  <script>
+    /** * ZENITH MASTER ENGINE: AUTHORITATIVE LOGIC INTEGRATION 
+     * TARGET: INDUSTRIAL TRANSACTION PROTOCOLS
+     * VERBOSE HANDSHAKE MODE ACTIVE
+     * PARITY: 759 LINE DENSITY ARCHITECTURE
+     */
+    let cache = {}; 
+    let hData = {}; 
+    let activeV = 'pipeline'; 
+    let isSyncing = false;
+    let activeRow = null; 
+    let activeCol = null;
+
+    /** * SYSTEM PULSE 
+     * Nexus synchronization verification heartbeat
+     */
+    function startPulse() { 
+      setInterval(function() { 
+        if(!isSyncing) {
+           refresh(); 
+        }
+      }, 300000); 
+    }
+
+    /** * DPI-AWARE CALIBRATION 
+     * Ensures hardware lock remains centered during resize events
+     */
+    window.addEventListener('resize', function() { 
+      window.scrollTo(0, 0); 
+    });
+
+    /** * MODE RECALIBRATION 
+     * Authoritative Hardware Theme Switching logic
+     */
+    function setMode(mode) {
+      const isTablet = (mode === 'tablet'); 
+      document.body.classList.toggle('tablet-mode', isTablet);
+      
+      const tB = document.getElementById('m-tab'); 
+      const dB = document.getElementById('m-desk');
+      
+      if(isTablet) {
+        tB.className = 'w-12 h-12 border clip-cyber bg-cyber-green text-black font-black text-[10px] uppercase shadow-[0_0_20px_#00f2ff] scale-105';
+        dB.className = 'w-12 h-12 border clip-cyber border-cyber-border text-cyber-accent font-black text-[10px] uppercase transition-all opacity-40';
+      } else {
+        tB.className = 'w-12 h-12 border clip-cyber border-cyber-border text-cyber-green font-black text-[10px] uppercase transition-all opacity-40';
+        dB.className = 'w-12 h-12 border clip-cyber bg-cyber-accent text-black font-black text-[10px] uppercase shadow-[0_0_20px_#ff3131] scale-105';
+      }
+      
+      // RE-RENDER GRID AFTER HARDWARE SWAP
+      renderTable();
+    }
+
+    /** * NEXUS SYNCHRONIZATION 
+     * Authoritative Bidirectional Handshake with tracker data
+     */
+    function refresh() { 
+      if(isSyncing) return; 
+      isSyncing = true; 
+      
+      const syncBtn = document.getElementById('syncBtn'); 
+      syncBtn.classList.add('animate-spin');
+      
+      google.script.run.withSuccessHandler(function(data) {
+        cache = data; 
+        renderTable(); 
+        
+        const timestamp = new Date().toLocaleTimeString();
+        document.getElementById('lastSync').innerText = 'Sync_Cycle: ' + timestamp;
+        
+        /** * LOG ENGINE POPULATION 
+          * Verbosely maps incoming telemetry logs
+          */
+        document.getElementById('logList').innerHTML = data.logs.map(function(log) {
+          const rawTime = log[0].split(' ')[1];
+          return '<div class="mb-4 border-l-4 border-cyber-accent/40 pl-5 font-mono">' +
+                 '<span class="text-cyber-green font-black">[' + rawTime + ']</span> ' +
+                 '<span class="text-cyber-accent font-black mx-2 uppercase tracking-tighter">' + log[1] + '</span>: ' +
+                 '<span class="text-white/80">' + log[2] + '</span>' +
+                 '</div>';
+        }).join('');
+        
+        google.script.run.withSuccessHandler(function(nexus) { 
+          syncBtn.classList.remove('animate-spin'); 
+          
+          const qcElement = document.getElementById('tqc');
+          qcElement.innerText = nexus.totalQC; 
+          
+          // TRIGGER RE-INITIALIZATION FLICKER
+          qcElement.classList.remove('glitch-active');
+          void qcElement.offsetWidth; // Force Reflow
+          qcElement.classList.add('glitch-active');
+
+          renderShards(nexus.clientData); 
+          isSyncing = false; 
+        }).getNexusData();
+        
+      }).getTrackerData();
+    }
+
+    /** * ARASAKA SHARD RENDER ENGINE 
+     * Liquid Easing + AUTHORITATIVE BADGE SYSTEM 
+     */
+    function renderShards(alerts) {
+      const container = document.getElementById('shards'); 
+      container.innerHTML = "";
+      
+      Object.keys(alerts).forEach(function(client, idx) {
+        const shardDiv = document.createElement('div'); 
+        shardDiv.className = 'shard-item'; 
+        shardDiv.style.setProperty('--idx', idx);
+        
+        const badgeCount = alerts[client].length;
+        
+        shardDiv.innerHTML = '<div class="industrial-shard-header" onclick="this.nextElementSibling.classList.toggle(\'open\')">' +
+          '<span class="tracking-widest font-black">' + client.toUpperCase() + '</span>' +
+          '<span class="text-[11px] text-cyber-green font-mono font-black border border-cyber-green/40 px-2 py-0.5 bg-cyber-green/5">' + badgeCount + '_A</span>' +
+          '</div>' +
+          '<div class="shard-wrapper">' +
+          '<div class="shard-content">' +
+          '<div class="bg-black/60 py-4 border-l-4 border-cyber-green/30 ml-2 shadow-inner">' +
+          alerts[client].map(function(item) {
+            const locName = item.loc.toUpperCase();
+            return '<div onclick="projectShard(\'' + item.url + '\',\'' + item.loc + '\')" class="shard-location-item hover:notes-underglow font-black transition-all p-2 pl-4 cursor-pointer text-cyber-green text-[10px]">' +
+                   '<span class="nexus-pulse mr-3">📍</span> ' + locName + ' / QC_' + item.qc +
+                   '</div>';
+          }).join('') +
+          '</div>' +
+          '</div>' +
+          '</div>';
+          
+        container.appendChild(shardDiv);
+      });
+    }
+
+    /** * GRIDLOCK RENDER ENGINE 
+     * IDENTITY BADGE INITIALIZATION + CONTEXTUAL GLOW
+     */
+    function renderTable() {
+      const d = cache[activeV]; 
+      if(!d) return; 
+      
+      const query = document.getElementById('gSearch').value.toLowerCase(); 
+      const gridClass = (activeV === 'registry') ? 'strict-grid-registry' : (activeV === 'history' ? 'strict-grid-history' : 'strict-grid-pipeline');
+      
+      document.getElementById('tHead').innerHTML = '<tr class="' + gridClass + ' p-5 font-mono text-gray-500 uppercase text-[11px] bg-black font-black border-b-2 border-white/10 tracking-[0.2em] shadow-xl">' +
+          d.headers.map(function(h) { 
+            return '<th class="text-left">' + h + '</th>'; 
+          }).join('') +
+          '<th class="text-center text-cyber-accent">X</th>' +
+        '</tr>';
+      
+      document.getElementById('tBody').innerHTML = d.rows.filter(function(row) {
+        const fullRowText = row.values.join(' ').toLowerCase();
+        return fullRowText.includes(query);
+      }).map(function(row) {
+        
+        // TELEMETRY IDENTITY BADGE CALCULATION
+        const rawName = row.values[0] || 'Z';
+        const initialBadge = rawName.charAt(0).toUpperCase();
+        
+        return '<tr class="' + gridClass + ' px-6 border-b border-white/5 hover:bg-white/5 transition-all font-mono min-h-[65px] group items-center">' +
+          '<td class="p-4 flex items-center gap-6 font-mono font-black truncate">' +
+            '<div class="badge-circle">' + initialBadge + '</div>' +
+            '<b class="name-plate truncate">' + rawName + '</b>' +
+          '</td>' +
+          row.values.slice(1).map(function(val, i) { 
+            const realIdx = i + 1; 
+            
+            // SELECT ENGINE FOR STATUS COLUMNS
+            if((activeV==='pipeline' || activeV==='history') && [1,2,3,5].includes(realIdx)){ 
+              let opts = (realIdx===5?['PROCESSING','DONE']:cache.dropdowns['col'+'BCD'[realIdx-1]]).map(function(o) {
+                const isSelected = (o === val) ? 'selected' : '';
+                return '<option value="' + o + '" ' + isSelected + '>' + o + '</option>';
+              }).join(''); 
+              return '<td class="p-2"><select onchange="sync(this,' + row.rowNum + ',' + realIdx + ')" class="bg-[#0c0c0c] border border-cyber-accent/40 text-cyber-accent text-[10px] p-2 rounded-full uppercase font-black cursor-pointer w-full font-mono outline-none shadow-md">' + opts + '</select></td>'; 
+            } 
+            
+            // INTENSE GLOW LOGIC BRANCH
+            let glowClass = "";
+            if (realIdx === 4 && activeV === 'pipeline') glowClass = "notes-underglow";
+            if (realIdx === 4 && activeV === 'history') glowClass = "history-yellow-glow";
+            
+            const clickTrigger = (realIdx === 4) ? 'onclick="openNote(' + row.rowNum + ',' + realIdx + ',`' + val + '`)"' : '';
+            
+            return '<td ' + clickTrigger + ' class="outline-none focus:text-white px-5 py-4 text-gray-300 font-mono ' + glowClass + ' truncate opacity-80 group-hover:opacity-100 transition-all text-[12px] min-w-0 cursor-pointer">' +
+                val +
+              '</td>'; 
+          }).join('') +
+          '<td class="flex justify-center">' +
+            '<button onclick="removeEntry(' + row.rowNum + ')" class="text-cyber-accent transform hover:scale-150 transition-all text-xl opacity-40 hover:opacity-100 font-black">✕</button>' +
+          '</td>' +
+        '</tr>';
+      }).join('');
+    }
+
+    /** * NOTE EDITOR ENGINE 
+     * AUTHORITATIVE CONTEXTUAL SYNC + INTENSE YELLOW
+     */
+    function openNote(row, col, text) {
+      activeRow = row;
+      activeCol = col;
+      
+      const terminalFrame = document.getElementById('noteEditorContainer');
+      const terminalTitle = document.getElementById('noteEditorTitle');
+      const textWorkspace = document.getElementById('noteTextarea');
+      
+      /**
+       * INTENSE HISTORY SYNC CALIBRATION
+       * Switches terminal accent to yellow if session is History
+       */
+      if (activeV === 'history') {
+        terminalFrame.style.borderColor = 'var(--yellow)';
+        terminalFrame.style.boxShadow = '0 0 50px rgba(255, 234, 0, 0.4)';
+        terminalTitle.style.color = 'var(--yellow)';
+        terminalTitle.style.borderColor = 'var(--yellow)';
+        textWorkspace.style.color = 'var(--yellow)';
+        textWorkspace.style.borderColor = 'var(--yellow)';
+      } else {
+        // DEFAULT ARASAKA ACCENT RED
+        terminalFrame.style.borderColor = 'var(--accent)';
+        terminalFrame.style.boxShadow = '0 0 50px rgba(255, 77, 77, 0.3)';
+        terminalTitle.style.color = 'var(--accent)';
+        terminalTitle.style.borderColor = 'var(--accent)';
+        textWorkspace.style.color = 'var(--green)';
+        textWorkspace.style.borderColor = 'var(--accent)';
+      }
+      
+      textWorkspace.value = text;
+      document.getElementById('noteModal').classList.remove('hidden');
+    }
+    
+    /** * ABORT SAVE PROTOCOL 
+     * Closes session and resets button state
+     */
+    function closeNote() { 
+      document.getElementById('noteModal').classList.add('hidden'); 
+      const saveBtn = document.getElementById('saveNoteBtn');
+      saveBtn.classList.remove('committing-state');
+      saveBtn.innerText = "COMMIT_SAVE";
+    }
+
+    /** * SAVE HANDSHAKE 
+     * Commits telemetry to Nexus with visual pulse
+     */
+    function saveNote() {
+      const committedText = document.getElementById('noteTextarea').value;
+      const saveBtn = document.getElementById('saveNoteBtn');
+      
+      // TRIGGER TELEMETRY PULSE
+      saveBtn.classList.add('committing-state');
+      saveBtn.innerText = "COMMITTING...";
+      
+      const nexusTarget = (activeV === 'pipeline') ? 'Lead Status' : 'History';
+      
+      google.script.run.withSuccessHandler(function() { 
+        closeNote(); 
+        refresh(); 
+      }).updateSheetCell(nexusTarget, activeRow, activeCol, committedText);
+    }
+
+    /** * PROJECT HUB INTERFACE 
+     * RESTORED SLIDING PANE ENGINE
+     */
+    function toggleHub(status) { 
+      const modal = document.getElementById('hubModal');
+      modal.classList.toggle('hidden', !status); 
+      
+      if(status) { 
+        shiftHub(0); 
+        google.script.run.withSuccessHandler(function(directoryData) { 
+          hData = directoryData; 
+          renderDir(); 
+        }).getHubDirectory(); 
+      } 
+    }
+
+    /** * RENDER DIRECTORY FOLDERS 
+     * RESTORED ARASAKA CLIP-PATH GEOMETRY
+     */
+    function renderDir() { 
+      const grid = document.getElementById('dirGrid');
+      grid.innerHTML = Object.keys(hData).map(function(folderName) {
+        return '<div onclick="openFolder(\'' + folderName + '\')" class="hub-folder-box group shadow-2xl">' +
+          '<span class="text-7xl opacity-70 group-hover:opacity-100 transition-all group-hover:scale-110">📂</span>' +
+          '<span class="text-cyber-accent font-black uppercase text-[10px] mt-4 tracking-[0.4em]">' + folderName + '</span>' +
+          '</div>';
+      }).join(''); 
+    }
+
+    function openFolder(folderName) { 
+      shiftHub(1); 
+      const list = document.getElementById('fileList');
+      list.innerHTML = hData[folderName].map(function(file) {
+        return '<div onclick="viewFile(\'' + file.link + '\')" class="p-6 bg-white/5 hover:bg-white/10 cursor-pointer text-[12px] font-mono transition-all rounded-lg flex items-center gap-6 group border-l-8 border-transparent hover:border-cyber-green shadow-xl">' +
+          '<span class="text-3xl transition-all">📄</span>' +
+          '<span class="text-white font-black uppercase tracking-[0.2em] transition-all">' + file.name + '</span>' +
+          '</div>';
+      }).join(''); 
+    }
+
+    function shiftHub(paneIndex) { 
+      const wrapper = document.getElementById('hubWrapper');
+      const offset = paneIndex * 33.33;
+      wrapper.style.transform = 'translateX(-' + offset + '%)'; 
+    }
+
+    function viewFile(url) { 
+      shiftHub(2); 
+      document.getElementById('docFrameHub').src = url; 
+    }
+
+    /** * PROJECTION HANDSHAKE 
+     * RESTORED IFRAME TELEMETRY SYSTEM
+     */
+    function projectShard(url, loc) { 
+      const title = document.getElementById('pTitle');
+      const frame = document.getElementById('pFrame');
+      
+      title.innerText = 'Projection_Handshake: ' + loc.toUpperCase(); 
+      frame.src = url; 
+      document.getElementById('pModal').classList.remove('hidden'); 
+    }
+
+    function closeProjection() { 
+      document.getElementById('pModal').classList.add('hidden'); 
+      document.getElementById('pFrame').src = ''; 
+    }
+
+    /** * MASTER TRANSACTION HANDLERS 
+     * VERBOSE SYNC LOGIC
+     */
+    function sync(element, row, col) { 
+      isSyncing = true; 
+      const newValue = element.value || element.innerText;
+      const targetTab = (activeV==='pipeline'?'Lead Status':(activeV==='registry'?'Registry':'History'));
+      
+      google.script.run.withSuccessHandler(function() { 
+        isSyncing = false; 
+        refresh(); 
+      }).updateSheetCell(targetTab, row, col, newValue); 
+    }
+
+    function removeEntry(rowNum) { 
+      const userConfirm = confirm("ERASE_DATA_PERMANENTLY?");
+      if(userConfirm) { 
+        isSyncing = true; 
+        google.script.run.withSuccessHandler(function() { 
+          isSyncing = false; 
+          refresh(); 
+        }).deleteEntry(activeV, rowNum); 
+      } 
+    }
+    
+    /** * OPEN FORGE MODULE 
+     * INTEGRATED 750PX ENGINE
+     */
+    function openForge(status) { 
+      if (status === undefined) status = true;
+      const box = document.getElementById('forgeBox');
+      box.classList.toggle('hidden', !status); 
+      
+      if(status) { 
+        const fieldsContainer = document.getElementById('fFields'); 
+        
+        // VERBOSE FIELD GENERATION
+        if(activeV==='pipeline') { 
+          const clientOpts = cache.dropdowns.colB.map(function(v) { return '<option>' + v + '</option>'; }).join('');
+          const depotOpts = cache.dropdowns.colC.map(function(v) { return '<option>' + v + '</option>'; }).join('');
+          const stageOpts = cache.dropdowns.colD.map(function(v) { return '<option>' + v + '</option>'; }).join('');
+          
+          fieldsContainer.innerHTML = '<input id="f1" placeholder="ENTRY_NAME_ID" class="forge-input">' +
+            '<select id="f2" class="forge-input"><option value="">SELECT_CLIENT</option>' + clientOpts + '</select>' +
+            '<select id="f3" class="forge-input"><option value="">SELECT_DEPOT</option>' + depotOpts + '</select>' +
+            '<select id="f4" class="forge-input"><option value="">APPLICATION_STAGE</option>' + stageOpts + '</select>' +
+            '<select id="f5" class="forge-input"><option>PROCESSING</option><option>DONE</option></select>'; 
+        } else { 
+          fieldsContainer.innerHTML = '<input id="f1" placeholder="CLIENT_REG_ID" class="forge-input">' +
+            '<input id="f2" placeholder="GID_MAP" class="forge-input">' +
+            '<input id="f3" placeholder="QC_COLUMN" class="forge-input">' +
+            '<div class="flex gap-4"><input id="fSR" placeholder="START_ROW" class="forge-input flex-1 font-mono"><input id="fER" placeholder="END_ROW" class="forge-input flex-1 font-mono"></div>'; 
+        } 
+      } 
+    }
+
+    /** * SUBMIT FORGE TRANSACTION 
+     * Commits telemetry to backend
+     */
+    function submitForge() { 
+      const field1 = document.getElementById('f1').value;
+      const field2 = document.getElementById('f2').value;
+      const field3 = document.getElementById('f3').value;
+      const field4 = document.getElementById('f4') ? document.getElementById('f4').value : '';
+      const field5 = document.getElementById('f5') ? document.getElementById('f5').value : 'PROCESSING';
+      const startR = document.getElementById('fSR') ? document.getElementById('fSR').value : '2';
+      const endR = document.getElementById('fER') ? document.getElementById('fER').value : '500';
+      
+      const payload = { 
+        name: field1, 
+        colB: field2, 
+        colC: field3, 
+        colD: field4, 
+        status: field5, 
+        client: field1, 
+        gid: field2, 
+        qcCol: field3, 
+        sRow: startR, 
+        eRow: endR 
+      }; 
+      
+      openForge(false); 
+      isSyncing = true; 
+      
+      google.script.run.withSuccessHandler(function() { 
+        isSyncing = false; 
+        refresh(); 
+      }).createEntry(activeV, payload); 
+    }
+
+    /** * MASTER VIEW SWITCHER 
+     * Handles UI tab transitions
+     */
+    function switchView(viewName, element) { 
+      activeV = viewName; 
+      
+      const allButtons = document.querySelectorAll('.view-btn');
+      allButtons.forEach(function(btn) { 
+        btn.classList.remove('active-tab', 'bg-cyber-accent', 'text-black'); 
+        btn.classList.add('bg-cyber-card', 'text-cyber-accent');
+      }); 
+      
+      element.classList.add('active-tab', 'bg-cyber-accent', 'text-black'); 
+      element.classList.remove('bg-cyber-card', 'text-cyber-accent');
+      
+      renderTable(); 
+    }
+
+    /** * ZENITH OS: END OF CORE LOGIC 
+     * [STABILITY: OPTIMAL]
+     * [DENSITY: VERBOSE]
+     */
+  </script>
+</body>
+</html>
